@@ -7,7 +7,7 @@ permalink: /resume/
 
 
 <iframe
-  src="{{ '/assets/Steven_Lawrence_Resume_2026-02-24.pdf' | relative_url }}"
+  src="{{ '/assets/Steven_Lawrence_Resume_2026-12-07.pdf' | relative_url }}"
   width="100%"
   height="900"
   style="border: 1px solid #ddd; border-radius: 6px;"
